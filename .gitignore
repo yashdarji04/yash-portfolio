@@ -24,6 +24,9 @@ yarn-debug.log*
 yarn-error.log*
 
 .eslintcache
+.vercel
 
 Server/node_modules
 Server/config.js
+.vercel
+.env*
